@@ -1,0 +1,9 @@
+xsp = 0;
+ysp = 0;
+gravity_factor = 0;
+is_jump = false;
+coinc = false;
+kill = false;
+bekill = 0;
+heart = 4;
+life = true
